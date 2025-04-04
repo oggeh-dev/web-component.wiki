@@ -3,5 +3,5 @@
   1. [Container](https://github.com/oggeh-dev/web-component/wiki/Templates#Container)
   2. [Repeat](https://github.com/oggeh-dev/web-component/wiki/Templates#Repeat)
   3. [Page Blocks](https://github.com/oggeh-dev/web-component/wiki/Templates#Page-Blocks)
-    1. [Text Block](https://github.com/oggeh-dev/web-component/wiki/Templates#-Text-Block)
-    2. [Media Block (photo)](https://github.com/oggeh-dev/web-component/wiki/Templates#-Media-Block-(photo))
+    1. [Text Block](https://github.com/oggeh-dev/web-component/wiki/Templates#Text-Block)
+    2. [Media Block (photo)](https://github.com/oggeh-dev/web-component/wiki/Templates#Media-Block-(photo))
