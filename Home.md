@@ -15,7 +15,7 @@
 ```html
 <script src="https://unpkg.com/@oggeh/web-component/dist/oggeh.min.js"></script>
 ```
-3. Finally, use the custom element for loading your dynamic content anywhere at the `<body>` tag (_see [Templates]((https://github.com/oggeh-dev/web-component/wiki/Templates))_).
+3. Finally, use the custom element for loading your dynamic content anywhere at the `<body>` tag (_see [Templates](https://github.com/oggeh-dev/web-component/wiki/Templates)_).
 
 ## Supported Properties
 
