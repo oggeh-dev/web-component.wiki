@@ -53,3 +53,7 @@
 1. [Router](https://github.com/oggeh-dev/web-component/wiki/Router)
 2. [Scripts](https://github.com/oggeh-dev/web-component/wiki/Scripts)
 3. [Anti-Flicker](https://github.com/oggeh-dev/web-component/wiki/AntiFlicker)
+
+## API Documentation
+
+See [API Reference](https://docs.oggeh.com/#reference-section) for additional details on available values for _select_ attribute on each API Method.
