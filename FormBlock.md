@@ -4,7 +4,7 @@
 | --- | --- |
 | `oggeh-form` | No |
 
-A set of templates for displaying teh content of a single form block.
+A set of templates for displaying the content of a single form block.
 
 ## Example:
 ```html
@@ -184,6 +184,8 @@ A set of templates for displaying teh content of a single form block.
   </div>
 </template>
 ```
+
+> **Note**: to understand how forms are being handled, see [Handling Forms](https://github.com/oggeh-dev/web-component/wiki/Forms), 
 
 <details>
   <summary><i>Example API Response Object</i></summary>

@@ -4,7 +4,7 @@
 | --- | --- |
 | `oggeh-repeat` | No |
 
-A template for repeated parts of the content, works when using a `<slot>` tag inside the required `oggeh-container` template.
+A template for repeated parts of the content works when using a `<slot>` tag inside the required `oggeh-container` template.
 
 ## Example:
 ```html

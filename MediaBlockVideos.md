@@ -4,7 +4,7 @@
 | --- | --- |
 | `oggeh-videos` | No |
 
-A template for displaying teh content of a single media block with videos.
+A template for displaying the content of a single media block with videos.
 
 ## Example:
 ```html
@@ -32,6 +32,8 @@ A template for displaying teh content of a single media block with videos.
   </div>
 </template>
 ```
+
+> **Notes**: You can only use the data attribute `data-oggeh-repeat` with this media/attachments blocks and/or receive a list of content from OGGEH API (_see [Handling Search Results](https://github.com/oggeh-dev/web-component/wiki/SearchResults)_).
 
 <details>
   <summary><i>Example API Response Object</i></summary>

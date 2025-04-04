@@ -4,7 +4,7 @@
 | --- | --- |
 | `oggeh-table` | No |
 
-A set of templates for displaying teh content of a single table block.
+A set of templates for displaying the content of a single table block.
 
 ## Example:
 ```html

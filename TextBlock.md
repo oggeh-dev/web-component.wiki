@@ -4,7 +4,7 @@
 | --- | --- |
 | `oggeh-text` | No |
 
-A template for displaying teh content of a single text block.
+A template for displaying the content of a single text block.
 
 ## Example:
 ```html
