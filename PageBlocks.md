@@ -1,5 +1,7 @@
 # Page Blocks
 
+## Supported Blocks
+
 1. [Text Block](https://github.com/oggeh-dev/web-component/wiki/TextBlock)
 2. [Media Block (photos)](https://github.com/oggeh-dev/web-component/wiki/MediaBlockPhotos)
 3. [Media Block (audio)](https://github.com/oggeh-dev/web-component/wiki/MediaBlockAudio)
