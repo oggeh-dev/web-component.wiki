@@ -101,30 +101,4 @@ You can add related news at the same view as well.
 </oggeh-content>
 ```
 
-Last but not least, you can add a list of news tags.
-
-## Exmample:
-```html
-<oggeh-content custom="news-tags">
-    <!-- Template for the overall tags container -->
-  <template id="oggeh-container">
-    <div class="single-sidebar">
-      <div class="sidebar-title">
-        <h1>Popular Tags</h1>
-        <span class="border"></span>    
-      </div>
-      <ul class="product-tag">
-        <slot></slot>
-      </ul>
-    </div>
-  </template>
-  <!-- Template for a tag item (a single tag in a list item) -->
-  <template id="oggeh-repeat">
-    <li>
-      <a href="/search?keyword={{ value }}">{{ value }}</a>
-    </li>
-  </template>
-</oggeh-content>
-```
-
-> **Note**: in this case, the placeholder `{{ value }}` represents the direct value for each news tag, where the API response object will be a list of tags (_i.e. `["tag-1", "tag-2", "tag-3"]`_).
+Last but not least, you can add a list of news tags (_see [Custom Methods](https://github.com/oggeh-dev/web-component/wiki/CustomMethods)_).

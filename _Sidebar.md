@@ -2,6 +2,7 @@
     - [Router](https://github.com/oggeh-dev/web-component/wiki/Router)
     - [Scripts](https://github.com/oggeh-dev/web-component/wiki/Scripts)
     - [Anti-Flicker](https://github.com/oggeh-dev/web-component/wiki/AntiFlicker)
+    - [Custom Methods](https://github.com/oggeh-dev/web-component/wiki/CustomMethods)
 2. [Templates](https://github.com/oggeh-dev/web-component/wiki/Templates)
     - [Container](https://github.com/oggeh-dev/web-component/wiki/Container)
     - [Repeat](https://github.com/oggeh-dev/web-component/wiki/Repeat)
