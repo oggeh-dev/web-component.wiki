@@ -33,11 +33,11 @@
   | `app` | `render` (_options: `meta`, `nav`, `slider`, `locations`, `contact`, `social`_ ) | | `<oggeh-content get="app" render="nav"></oggeh-content>` |
   | `model` | | `start-key` | `<oggeh-content get="mode" start-key=""></oggeh-content>` |
   | `pages` | | `start-key` | `<oggeh-content get="pages" start-key="" limit=""></oggeh-content>` |
-  | `page` | | `key`| `<oggeh-content get="page" key=""></oggeh-content>` |
-  | `page-related` | | `key`, `model` (options: `*`, `product`, `event`, or a custom model key) | `<oggeh-content get="page-related" key="" model=""></oggeh-content>` |
+  | `page` | | `key`, `scope` (_options: `subject`, `header`, ..., `childs`_) | `<oggeh-content get="page" key=""></oggeh-content>` |
+  | `page-related` | | `key`, `model` (_options: `*`, `product`, `event`, or a custom model key_) | `<oggeh-content get="page-related" key="" model=""></oggeh-content>` |
   | `search-results` | `keyword` | | `<oggeh-content get="search-results" keyword=""></oggeh-content>` |
   | `news` | | `start-date`, `limit` | `<oggeh-content get="news" start-date="" limit="4"></oggeh-content>` |
-  | `news-article` | `timestamp` | | `<oggeh-content get="news-article" timestamp=""></oggeh-content>` |
+  | `news-article` | | `timestamp`, `scope` (_options: `subject`, `header`, ..., `childs`_) | `<oggeh-content get="news-article" timestamp=""></oggeh-content>` |
   | `news-related` | | `timestamp`, `limit` | `<oggeh-content get="news-related" timestamp=""></oggeh-content>` |
 3. `custom`: Accepts a custom method defined at the global `oggeh` object (_see [Custom Methods](https://github.com/oggeh-dev/web-component/wiki/CustomMethods)_).
 
