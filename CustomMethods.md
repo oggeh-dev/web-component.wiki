@@ -26,6 +26,11 @@ You can extend the global `oggeh` object by adding a new custom method. For exam
 </script>
 ```
 
+> **Note:** You can place a `cache-only` tag for pre-populating the required data if the request is not already processed at the current page:
+```html
+<oggeh-template get="page" key="YOU_PAGE_KEY" cache-only></oggeh-tmeplate> 
+```
+
 Then you can use the `custom` property with the value `news-tags`. Note the hyphen separator `-`. Our web component will transform that value to `getNewsTags` and look for it in your global `oggeh` object.
 
 ## Exmample:
