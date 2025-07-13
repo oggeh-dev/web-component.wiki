@@ -19,6 +19,7 @@ The native [Content Template](https://developer.mozilla.org/en-US/docs/Web/HTML/
 | `is` | Decides to display token value if it exists or is empty | `{{ fax \| is(fax) }}` |
 | `fallback` | Decides to display an alternative value if the token does not exist or is empty | `{{ cover.maximum.url \| fallback('data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==') }}` |
 | `join` | Concatenates token list using the provided separator | `{{ tags \| join(', ') }}` |
+| `trim` | Truncate long text after a specified number of words | `{{ subject \| trim(10) }}` |
 | `formatDate` | Displays unix timestamp in the following format `MMM DD, YYYY` | `{{ timestamp \| formatDate }}` |
 | `formatTime` | Displays unix timestamp in the following format `HH:MM:SS AM/PM` | `{{ timestamp \| formatTime }}` |
 
